@@ -1,9 +1,21 @@
 ## My projects/learnings/experiments with various data technologies
 
-Five data platforms, all finance-shaped, all built end to end rather than as demos.
+Six data platforms, all finance-shaped, all built end to end rather than as demos.
 
 > **All independent personal projects.** Built entirely from public sources and
 > synthetic data, on personal time and equipment.
+
+### [fructus](https://github.com/ambarshukla/fructus)
+
+Python, FastAPI, Postgres, a local LLM through Ollama.
+
+Dividend histories rebuilt from SEC filings, for US companies and for UK, European,
+Japanese and Korean companies that file there too. Each dividend is tracked from
+announcement to payment, including amendments and cancellations, so you can see what was
+known on any past date as well as what was paid.
+
+Rules extract the numbers, the LLM gives a second reading on hard cases, and anything
+uncertain goes to a person to decide. Every number links back to the sentence it came from.
 
 ### [rivus](https://github.com/ambarshukla/rivus)
 
