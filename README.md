@@ -5,7 +5,7 @@ Six data platforms, all finance-shaped, all built end to end rather than as demo
 > **All independent personal projects.** Built entirely from public sources and
 > synthetic data, on personal time and equipment.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 ### [fructus](https://github.com/ambarshukla/fructus) - Dividends histories
 
 Python, FastAPI, Postgres, a local LLM through Ollama.
@@ -18,7 +18,7 @@ known on any past date as well as what was paid.
 Rules extract the numbers, the LLM gives a second reading on hard cases, and anything
 uncertain goes to a person to decide. Every number links back to the sentence it came from.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 
 ### [rivus](https://github.com/ambarshukla/rivus) - Real-time Cryto streaming
 
@@ -37,7 +37,7 @@ of the raw messages can be deleted and rebuilt by replaying them.
 [architecture](https://github.com/ambarshukla/rivus/blob/main/docs/ARCHITECTURE.md) ·
 [build log](https://github.com/ambarshukla/rivus/blob/main/docs/BUILD_LOG.md)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 
 ### [merx](https://github.com/ambarshukla/merx) - Commodities data
 
@@ -55,7 +55,7 @@ Live: [data](https://merx.ambarshukla.dev/client) ·
 [two sources](https://merx.ambarshukla.dev/sources) ·
 [operations](https://merx.ambarshukla.dev/ops)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 
 ### [pretium](https://github.com/ambarshukla/pretium) - Remittance rates
 
@@ -76,7 +76,7 @@ Live: [comparison](https://pretium.ambarshukla.dev) ·
 [operations](https://pretium.ambarshukla.dev/ops) ·
 [method](https://pretium.ambarshukla.dev/about)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 
 ### [parvum](https://github.com/ambarshukla/parvum) - Wealth Management
 
@@ -90,7 +90,7 @@ Databricks and Delta for the lakehouse, Quarkus and Postgres for serving hosted 
 Live: [client dashboard](https://parvum-dashboard.vercel.app) ·
 [internal tools](https://parvum-internal.vercel.app/?demo=1)
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---
 
 ### [intus](https://github.com/ambarshukla/intus) - Business internal data
 
