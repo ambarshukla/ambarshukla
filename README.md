@@ -7,7 +7,7 @@ Six data platforms, all finance-shaped, all built end to end rather than as demo
 
 ---
 
-### [fructus](https://github.com/ambarshukla/fructus) &nbsp;`Dividend histories`
+### [fructus](https://github.com/ambarshukla/fructus) &nbsp;`Dividend histories and forecasting`
 
 **Stack:** Python, FastAPI, Postgres, a local LLM through Ollama.
 
